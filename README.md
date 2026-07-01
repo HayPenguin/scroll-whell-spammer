@@ -2,6 +2,16 @@
 
 A small Windows utility that continuously sends mouse wheel input while a key is held.
 
+## Download
+
+For easy use on Windows, download and run:
+
+```text
+dist/Scroll Wheel Spammer.exe
+```
+
+Windows may show a SmartScreen or antivirus warning because this is an unsigned executable that sends mouse wheel input. The source code is included so you can inspect what it does before running it.
+
 ## Run
 
 ```powershell
